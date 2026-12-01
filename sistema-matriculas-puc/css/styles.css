@@ -1,0 +1,94 @@
+:root {
+    --puc-primary: #003366;
+    --puc-secondary: #0055a5;
+    --puc-accent: #e6a817;
+    --puc-bg: #f4f7fb;
+    --puc-card-shadow: 0 4px 14px rgba(0, 51, 102, 0.08);
+}
+
+body {
+    background-color: var(--puc-bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #1f2937;
+}
+
+.navbar-puc {
+    background: linear-gradient(135deg, var(--puc-primary) 0%, var(--puc-secondary) 100%);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.hero-login {
+    background: linear-gradient(135deg, #002244 0%, #004b93 100%);
+    color: #ffffff;
+    border-radius: 1rem 0 0 1rem;
+}
+
+@media (max-width: 767.98px) {
+    .hero-login {
+        border-radius: 1rem 1rem 0 0;
+    }
+}
+
+.card-custom {
+    border: none;
+    border-radius: 0.85rem;
+    box-shadow: var(--puc-card-shadow);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 51, 102, 0.12);
+}
+
+.badge-status-ATIVA {
+    background-color: #d1fae5;
+    color: #065f46;
+    border: 1px solid #10b981;
+}
+
+.badge-status-AGUARDANDO_QUORUM {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #f59e0b;
+}
+
+.badge-status-CANCELADA {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #ef4444;
+}
+
+.badge-status-ENCERRADA {
+    background-color: #e0e7ff;
+    color: #3730a3;
+    border: 1px solid #6366f1;
+}
+
+.stat-card {
+    border-left: 4px solid var(--puc-secondary);
+}
+
+.btn-puc {
+    background-color: var(--puc-primary);
+    border-color: var(--puc-primary);
+    color: #fff;
+}
+
+.btn-puc:hover {
+    background-color: var(--puc-secondary);
+    border-color: var(--puc-secondary);
+    color: #fff;
+}
+
+.progress-vagas {
+    height: 8px;
+    border-radius: 999px;
+}
+
+.demo-credentials-box {
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 0.65rem;
+    font-size: 0.85rem;
+}
